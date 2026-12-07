@@ -6,6 +6,7 @@ permalink: /media/
 
 Interviews, podcasts, and media mentions.
 
+- [S17 E56: Andreas Brekken & Mark Karpelès on Bitcoin Security & Forks](https://www.youtube.com/watch?v=jvDkKM1D3Ec)
 - [SideShift.ai Founder Says 2026 Crypto Sell-Off Is Misread](https://www.thestreet.com/crypto/markets/sideshift-ai-founder-says-2026-crypto-sell-off-is-misread)
 - [S16 E16: Andreas Brekken on SideShift & Bitcoin Neutrality](https://bitcoin-takeover.com/s16-e16-andreas-brekken-on-sideshift-bitcoin-neutrality/)
 - [Andreas Brekken, Founder of SideShift.ai, on Bull Run, Meme Coins, and Ethereum Sharding \| Ep. 327](https://cryptonews.com/exclusives/andreas-brekken-founder-of-sideshift-ai-on-bull-run-meme-coins-and-ethereum-sharding-ep-327.htm)
