@@ -36,6 +36,7 @@ Interviews, podcasts, and media mentions.
 
 ## Press quotes and coverage
 
+- [SideShift founder predicts $250K Bitcoin in 2027, warns of another block size war](https://crypto.news/sideshift-founder-predicts-250k-bitcoin-in-2027-warns-of-another-block-size-war/) — Crypto.news, Dec 2026
 - [Bitcoin Holds $110K, But Traders Just Bet $1.15B on Crash to $104K](https://cryptonews.com/news/bitcoin-holds-110k-but-traders-just-bet-1-15b-on-crash-to-104k/) — Cryptonews, Oct 2025
 - [ChatGPT’s HYPE Analysis: Support Test as Polymarket Launches](https://cryptonews.com/news/chatgpts-hype-analysis-38-87-tests-critical-support-as-polymarket-integration-launches-can-35-hold/) — Cryptonews, Oct 2025
 - [Bitcoin ETFs: Boon or Bane for Decentralization? Experts Weigh In](https://www.kitco.com/news/article/2024-06-26/bitcoin-etfs-boon-or-bane-decentralization-experts-weigh) — Kitco, Jun 2024
